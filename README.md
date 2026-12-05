@@ -22,7 +22,7 @@ Then just ask: *"make a reel from ~/Desktop/take.mov"*, *"plan a reel about my n
 |---|---|---|
 | `make` | From your takes to an exported reel, or from an idea to a carousel. You approve the rough cut (or the slides' text), ask for changes in plain words, export. | Yes |
 | `plan` | Three hooks, the beats (what is said, what is on screen), b-roll list, CTA and caption. | No |
-| `styles` | Every style with a preview you can open. | No |
+| `styles` | Every style and what it looks like. | No |
 
 ## Video Factory
 
