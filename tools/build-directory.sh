@@ -42,6 +42,8 @@ open(pj, 'w').write(json.dumps(d, indent=2, ensure_ascii=False) + '\n')
 # The check: no web address, local address or plugin-root variable outside README and LICENSE
 # (in plugin.json only homepage and author.url may hold one), no image or font.
 bad = re.compile(r'https?://|www\.|localhost|127\.0\.0\.1|CLAUDE_PLUGIN_ROOT|\$\{|[\w.-]+\.(?:com|site|io|ai|dev|app)\b|[\w.+-]+@[\w-]+\.')
+# Naming a manifest file or link field anywhere else makes the policy refuse even the allowed links
+named = re.compile(r'homepage|README|plugin\.json|marketplace\.json|\.mcp\.json|settings\.json|CLAUDE\.md|SessionStart|--allowedTools|\bnpm\b', re.I)
 found = []
 for root, dirs, files in os.walk(w):
     dirs[:] = [x for x in dirs if x != '.git']
@@ -61,6 +63,8 @@ for root, dirs, files in os.walk(w):
         for n, line in enumerate(text.splitlines(), 1):
             if bad.search(line):
                 found.append(f'{rel}:{n}: {line.strip()[:120]}')
+            elif rel != os.path.join('.claude-plugin', 'plugin.json') and named.search(line):
+                found.append(f'{rel}:{n}: names a file or field the policy guards: {line.strip()[:100]}')
 if found:
     sys.exit('Not accepted by the directory policy:\n  ' + '\n  '.join(found))
 EOF
