@@ -1,6 +1,6 @@
 # Privacy Policy: Video Factory plugin for Claude
 
-Last updated: 24 November 2026
+Last updated: 11 December 2026
 
 This policy covers the **Video Factory plugin** (this repository). The plugin is a set of instructions for
 Claude: it contains no code that runs on its own, no tracking and no analytics.
@@ -9,7 +9,7 @@ Claude: it contains no code that runs on its own, no tracking and no analytics.
 - **Nothing is collected by the plugin's author.** The plugin sends no data to Cris Catalyst, Velocity Lab or
   any other server of ours.
 - **On your Mac only.** When you ask Claude to make a video, the plugin tells Claude to talk to the Video
-  Factory app running on your own computer (`http://localhost:3030`): the paths of the files you choose, your
+  Factory app running on your own computer: the paths of the files you choose, your
   script or idea, and your corrections go to that local app.
 - **Styles and plans.** The list of styles ships inside the plugin. Reel plans are written by Claude in your
   conversation; the plugin stores nothing.
@@ -24,4 +24,4 @@ Code account, under Anthropic's terms.
 The plugin retains nothing. Your projects stay on your Mac until you delete them.
 
 ## Contact
-Questions: open an issue at https://github.com/criscatalyst/video-factory-plugin/issues
+Questions: open an issue in this plugin's GitHub repository.

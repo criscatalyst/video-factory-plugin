@@ -1,7 +1,7 @@
 [
- {"id": "talking-head", "name": "Talking head", "kind": "video", "input": "raw-video", "blurb": "Full frame, proof behind your head."},
- {"id": "split-screen", "name": "Split screen", "kind": "video", "input": "raw-video", "blurb": "You in a card, real footage and graphics above."},
- {"id": "carousel-clean", "name": "Clean", "kind": "carousel", "input": "topic", "blurb": "Big headlines on paper, numbered points, a quote and your keyword. No photos needed."},
- {"id": "carousel-personal", "name": "Personal", "kind": "carousel", "input": "topic", "blurb": "Your photos, split view, numbered points."},
- {"id": "carousel-card", "name": "Card", "kind": "carousel", "input": "topic", "blurb": "Tweet cards between two photo slides."}
+ {"id": "talking-head", "name": "Talking head", "kind": "video", "input": "raw-video", "blurb": "Full frame, proof behind your head.", "preview": "previews/talking-head.jpg"},
+ {"id": "split-screen", "name": "Split screen", "kind": "video", "input": "raw-video", "blurb": "You in a card, real footage and graphics above.", "preview": "previews/split-screen.jpg"},
+ {"id": "carousel-clean", "name": "Clean", "kind": "carousel", "input": "topic", "blurb": "Big headlines on paper, numbered points, a quote and your keyword. No photos needed.", "preview": "previews/carousel-clean/"},
+ {"id": "carousel-personal", "name": "Personal", "kind": "carousel", "input": "topic", "blurb": "Your photos, split view, numbered points.", "preview": "previews/carousel-personal/"},
+ {"id": "carousel-card", "name": "Card", "kind": "carousel", "input": "topic", "blurb": "Tweet cards between two photo slides.", "preview": "previews/carousel-card/"}
 ]

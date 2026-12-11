@@ -16,6 +16,20 @@ In Claude Code:
 Then just ask: *"make a reel from ~/Desktop/take.mov"*, *"plan a reel about my new offer"*,
 *"show me the video styles"*.
 
+<!-- gallery -->
+## Styles
+
+| Talking head | Split screen |
+|---|---|
+| ![Talking head: full frame, proof behind your head](assets/previews/talking-head.jpg) | ![Split screen: you in a card, real footage and graphics above](assets/previews/split-screen.jpg) |
+
+Carousels from an idea:
+
+| Clean | Personal | Card |
+|---|---|---|
+| ![Clean carousel](assets/previews/carousel-clean/01.jpg) | ![Personal carousel](assets/previews/carousel-personal/01.jpg) | ![Card carousel](assets/previews/carousel-card/01.jpg) |
+<!-- /gallery -->
+
 ## What's inside
 
 | Skill | What it does | Needs the app |
@@ -36,13 +50,13 @@ Already a member? The Setup post in the Velocity Lab area on Whop installs the a
 
 Video Factory is a paid product of this plugin's author (Cris Catalyst), sold with the Velocity Lab membership.
 When the app isn't installed or its membership isn't active, the `make`, `plan` and `styles` skills say so
-once per conversation and include one link to the membership
-(`velocitylab.whop.site`, with `utm_source=claude-plugin` so we can count visits from the plugin). There are no
-other ads or affiliate links.
+once per conversation and point to the membership. When the app is installed but locked, its own message
+includes one link to the membership (`velocitylab.whop.site`, with `utm_source=claude-plugin` so we can count
+visits from the plugin). There are no other ads or affiliate links.
 
 ## How it works
 
-The plugin is instructions only. It talks to the app on `localhost:3030` through `vfctl`, a small script that
-ships with Video Factory: it creates the project, starts each step, relays the editor's messages and questions,
+The plugin is instructions only. It talks to the app on `localhost:3030` through `vfctl`, a small command that
+Video Factory installs with it: it creates the project, starts each step, relays the editor's messages and questions,
 waits for the preview and runs the export. Nothing leaves your Mac except what the app itself does (its
 membership check, Claude).

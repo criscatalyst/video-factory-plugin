@@ -5,7 +5,7 @@ description: Make a short-form video (reel, TikTok, Short) or an Instagram carou
 
 # Make a video with Video Factory
 
-Video Factory is an app on the user's Mac (http://localhost:3030). It does the editing: each project has its
+Video Factory is an app on the user's Mac. It does the editing: each project has its
 own editor (a Claude session inside the app) and every render is made locally. **You are the bridge**: you
 start the project, relay the user's choices and corrections to the editor, and bring back what it made. Never
 edit the project's files yourself, and never touch the app's code.
@@ -13,8 +13,8 @@ edit the project's files yourself, and never touch the app's code.
 Everything goes through `vfctl`, a script that ships with the app (Python 3, no dependencies).
 
 ## 1. Is Video Factory here?
-First, every time: read `${CLAUDE_PLUGIN_ROOT}/skills/make/check.md` and follow it. It tells you whether the
-app is ready, where `vfctl` is, and what to tell the user when it isn't there. Go on only when it is ready.
+First, every time: read `check.md` in this skill's folder and follow it. It tells you whether the app is
+ready and what to tell the user when it isn't there. Go on only when it is ready.
 
 ## 2. Pick the style
 `vfctl styles` lists the styles this copy has. Each has an `input`; this plugin uses only two kinds:
